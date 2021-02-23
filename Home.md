@@ -2,10 +2,12 @@ Welcome to the wiki of Star Wars Lightsabers for Garry's Mod!
 
 This wiki touches on modding this mod.
 
-Note that I will not provide help if you do not know what you are doing (i.e. You do not know how to code)
+Please note that I will not provide modding help if you do not know what you are doing (i.e. You do not know how to code)
 
-I will also not provide any help with extracted version of this mod (or any other mod), nor I will help you with editing the mod.
+I will also not provide any help with editing (not using the modding API described on this wiki) the mod itself.
 
-Please do not upload edited or not version of this mod anywhere. You should upload self contained addons that use the APIs listed on this wiki.
-
-The only official source for this mod is this repository and [this Steam Workshop page](http://steamcommunity.com/sharedfiles/filedetails/?id=111412589 "Star Wars Lightsabers Workshop Page").
+List of pages:
+* [Console commands and variables](https://github.com/robotboy655/gmod-lightsabers/wiki/Console-commands-and-variables)
+* [Custom models](https://github.com/robotboy655/gmod-lightsabers/wiki/Custom-Models)
+* [Tool Modding](https://github.com/robotboy655/gmod-lightsabers/wiki/Tool-Modding)
+* [Weapon & Entity Modding](https://github.com/robotboy655/gmod-lightsabers/wiki/Weapon-&-Entity-Modding)
