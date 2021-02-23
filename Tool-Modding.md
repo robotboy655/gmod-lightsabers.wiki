@@ -1,7 +1,4 @@
-
-# Tool Modding
-
-How to add new stuff to the Sandbox tool. All of the code in this section **must** be called shared - both on client and server.
+This page teaches how to add new stuff to the Sandbox tool. All of the code in this section **must** be called shared - both on client and server.
 
 ## Adding models for the tool
 ```
