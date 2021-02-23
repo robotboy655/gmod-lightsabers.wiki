@@ -1,6 +1,6 @@
 This page describes ways you can affect the Weapon and Entity of the mod.
 
-# Custom damage for lightsaber ( Weapon and Entity, Serverside )
+# Custom damage for lightsaber (Weapon and Entity, Serverside)
 ```
 hook.Add( "CanLightsaberDamageEntity", "my_unqiue_hook_name_here", function( victim, lightsaber, trace )
 	return 50 -- Makes the damage twice as high for the weapon
@@ -14,7 +14,7 @@ hook.Add( "CanLightsaberDamageEntity", "my_unqiue_hook_name_here", function( vic
 end )
 ```
 
-# Preventing force power usage ( Weapon, Shared )
+# Preventing force power usage (Weapon, Shared)
 ```
 GM:CanUseLightsaberForcePower( Entity owner, string power ) - return false to disallow owner to use and hide given Force Power from UI
 ```
@@ -71,7 +71,7 @@ rb655_AddForcePower( {
 } )
 ```
 
-# Adding custom HUD, hiding default HUD ( Weapon, Clientside )
+# Adding custom HUD, hiding default HUD (Weapon, Clientside)
 ```
 GM:LightsaberDrawHUD( bool SelectionEnabled, number Force, number MaxForce, number SelectedForceID, table forcePowersTable )
 
@@ -89,7 +89,7 @@ hook.Add( "LightsaberDrawHUD", "my_unqiue_hud_hook_name_here", function( ForceSe
 end )
 ```
 
-# Preventing default Force Power selection functionality ( Weapon, Clientside )
+# Preventing default Force Power selection functionality (Weapon, Clientside)
 ```
 GM:LightsaberPlayerBindPress( ply, bind, pressed )
 
@@ -106,7 +106,7 @@ Console Command | Info
 `rb655_select_next 1` | Selects the Force Power at the next slot
 `rb655_select_next -1` | Selects the Force Power at the previous slot
 
-# Spawning the weapon and giving it custom colors, etc ( Serverside )
+# Spawning the weapon and giving it custom colors, etc (Serverside)
 
 Example:
 ```
