@@ -12,3 +12,4 @@ Console Variable | Default | Realm | Info
 `rb655_lightsaber_infinite` `1/0` | 0 | Server | Enables infinite Force
 `sbox_maxent_lightsabers` `<number>` | 2 | Server | Server Lightsaber Entity limit
 `rb655_lightsaber_allow_knockback` `1/0` | 1 | Server | Allow Lightsaber SWEP to knock players back when they are damaged by it
+`rb655_lightsaber_disallow_custom_content` `1/0` | 1 | Server | If set to non 0, disallows custom content (model paths that are not in the tool options) to be used when loading settings from Sandbox tool
